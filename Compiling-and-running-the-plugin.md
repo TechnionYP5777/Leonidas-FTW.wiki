@@ -1,6 +1,7 @@
 first of all you will need to clone the project, here are a few important steps in the project's importing process.
 
-disclaimer: all screenshots and menu items described were taken from intellij for mac, so it might look a little different on you machine. 
+**disclaimer:**
+ all screenshots and menu items described were taken from intellij for mac, so it might look a little different on you machine. 
 
 ## Importing
 After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
