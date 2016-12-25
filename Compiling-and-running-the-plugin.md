@@ -1,5 +1,4 @@
 **CURRENT VERSION:**
- **This is the first part of the tutorial, and the idea is to get you to a state where you can compile and run the current code in this repo == set up your plugin development environment. Hopefully this will help team members who had some trouble. The implementation of the plugin will be discussed in part 2.**
 
 -Download IntellliJ community edition 2016.2.x 
 
