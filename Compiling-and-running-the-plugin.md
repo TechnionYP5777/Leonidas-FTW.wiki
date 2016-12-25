@@ -1,3 +1,50 @@
+CURRENT VERSION:
+
+-Download and install the latest JDK (1.8.X) fit for your system form here:
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
+
+-open the project, wait for intellij to finish all background loading.
+
+Go to file-> project structure, and under Project SDK hit new->intellij platform plugin SDK:
+
+image
+
+In the opened window select the installation folder of your intelliJ, hit ok:
+image
+
+-when prompted to choose a JDK, choose the one you have just installed :
+image
+
+-set your project’s SDK as the newly created sdk:
+image
+
+-also make sure your project language level is 8 (in the same window).
+
+-clone the source code of intelliJ community edition to your machine, using the following git command:
+
+image
+
+--depth 1 is super important! You don’t want to be spending two days cloning!
+Cloning the source code is needed in order to use the IntelliJ libraries such as PSI.
+
+-still under the project structure window, choose SDKs, select the newly created SDK, hit the sourcepath tab, and click the + to add sources to the project:
+
+image
+
+Select the folder where you cloned the intelliJ community source code，and choose all of the files:
+
+image
+
+Hit apply and ok.
+
+-again, in the project structure window, choose modules, choose the intellij-spartanizer project, go to the dependencies tab, and make sure the default module sdk is the one we have created:
+
+image
+
+All done! You should be able to run the project! When running an intellij plugin project, the result is the spawning of another intellij, containing the plugin!
+
+ECLIPSE VERSION (OBSELETE)
+
 first of all you will need to clone the project, here are a few important steps in the project's importing process.
 
 **disclaimer:**
