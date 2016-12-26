@@ -77,7 +77,7 @@ All done! You should be able to run the project! When running an intellij plugin
 <br>
 
 
-**ECLIPSE VERSION (OBSELETE)**
+**ECLIPSE VERSION (OBSOLETE)**
 
 first of all you will need to clone the project, here are a few important steps in the project's importing process.
 
