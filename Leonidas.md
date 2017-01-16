@@ -1,5 +1,21 @@
-## The Template Trees and The Annotations
-TBD
+## The Language definition 
+The Leonidas Language defines a way of representing tippers.
+Each tipper is created by specifying a legal Java 8 compilable Class:
+**`class`** `TipperName` **`extends`** `GenericPsiElement`
+In this class resides two methods:
+* `from()` - representing a general structure of a code that **should be replaced**.
+* `to()`   - representing a general structure of a code that **should be replaced to**.
+Each of the two should always be annotated with the **`@Leonidas(value)`** annotation, where `value` is the class object (of type `Class<? extends PsiElement>`) of the root `PsiElement` that the tipper refers to.
+This is essential as sometimes, we want to capture a structure that its definition requires some extra not-interesting code. For example, if we wish to capture an access to an array as the root element of the tipper, we need to define it first, but the definition itself is irrelevant to the tipper.
+
+### The Stub Methods
+Most of the tippers defines a generic way of dealing with any instance of a certain type. For example, if we wish to eliminate the redundant braces `{ }` from a single-then statemented if statement, we would like a way to represent a statement, regardless of its content. We use **Stub Method Based Architecture** to represent such generic elements. Each of a generic element is represented as a method call. For Example: `statement(order)` for a statement, `booleanExpression(order)` for an expression evauated to either **`true`** or **`false`** and so on. Each method call holds an Integer named order. The order is crucial for the matching of the two trees. If two stub method calls, each in a different tree, are specified with the same order, the two elements are identical in the two trees and the matcher should refer them as identical.  
+
+## The Tree Builder
+Once a tipper class is created, Psi creates an AST (Abstract Syntax Tree) of PsiElements. The tree builder takes the complete Class's AST and returns the relevant part of the tree (specified by the `@Leonidas(value)` annotation) for each of the two `from()` and `to() methods. 
+
+### Stub Pruning 
+After the trees are created, the irrelevant parts of the trees are "cut off" by removing the contents of the Inner `PsiElement`s held by the stub methods calls.
 
 ## The Matcher
 The `PsiTreeMatcher` class has the `match` method. It gets two `PsiElement`s that represent the partial tree that we want to match from the user and the generic template we are trying to match to, which is called the `fromTree`. The matcher basically traverses the trees simultaneously and checks that the structure is the same, i.e they are the same type, they have the same type of children and more. Using the `putUserData` and the `getUserData` methods we can check other constrains (for example number of statements in block).
