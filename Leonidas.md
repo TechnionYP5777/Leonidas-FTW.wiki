@@ -15,7 +15,7 @@ Most of the tippers defines a generic way of dealing with any instance of a cert
 Once a tipper class is created, Psi creates an AST (Abstract Syntax Tree) of PsiElements. The tree builder takes the complete Class's AST and returns the relevant part of the tree (specified by the `@Leonidas(value)` annotation) for each of the two `from()` and `to() methods. 
 
 ### Stub Pruning 
-After the trees are created, the irrelevant parts of the trees are "cut off" by removing the contents of the Inner `PsiElement`s held by the stub methods calls.
+After the trees are created, the irrelevant parts of the trees are "cut off" by removing the contents of the Inner `PsiElement`s held by the stub methods calls. The stub method call is replaced with GenericPsiElement that represents the generic Psi element. For example, "statement()" will be replaced with GenericPsiStatement. Notice there is a need to prun the tree upwards as the PsiMethodCallExpression might be included in more irrelevant elemnts such as PsiExpressionStatement.
 
 ## The Matcher
 The `PsiTreeMatcher` class has the `match` method. It gets two `PsiElement`s that represent the partial tree that we want to match from the user and the generic template we are trying to match to, which is called the `fromTree`. The matcher basically traverses the trees simultaneously and checks that the structure is the same, i.e they are the same type, they have the same type of children and more. Using the `putUserData` and the `getUserData` methods we can check other constrains (for example number of statements in block).
