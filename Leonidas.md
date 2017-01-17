@@ -1,7 +1,7 @@
 ## The Language definition 
 The Leonidas Language defines a way of representing tippers.
 Each tipper is created by specifying a legal Java 8 compilable Class:
-**`class`** `TipperName` **`extends`** `GenericPsiElement`
+**`class`** `TipperName` **`extends`** `GenericPsiElementStub`
 In this class resides two methods:
 * `from()` - representing a general structure of a code that **should be replaced**.
 * `to()`   - representing a general structure of a code that **should be replaced to**.
