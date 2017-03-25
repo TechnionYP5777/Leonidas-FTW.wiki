@@ -1,4 +1,4 @@
-**Merging tutorial**
+**Merging tutorial** 
 Following some conversations we had, it seems  like some of us (including me), are still GIT-o-phobic.
 Even in the darkest of times (where we are forced to choose between keeping our changes, or override changes of others), there is always light at the end of the tunnel :1st_place_medal: 
 many times fine-grained merging is needed (and not simply overriding or accepting entire files).
