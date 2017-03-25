@@ -17,7 +17,28 @@ Each class must have a Javadoc preceding its delaration that includes the author
 
 ## Stream API
 
-Use the newly introduced stream API instead of old fashioned loops. This means that simple loops that operate on all variables, perform maps, reductions, etc... should be replaced with the appropiate calls to the functions in the stream API. Of course not all for loops can be replaced with stream calls - use your discretion and tools provided by IntelliJ to make sure the new API is used where possible.
+Use the newly introduced stream API instead of old fashioned loops. This means that simple loops that operate on all variables, perform maps, reductions, etc... should be replaced with the appropiate calls to the functions in the stream API. Of course not all for loops can be replaced with stream calls - use your discretion and tools provided by IntelliJ to make sure the new API is used where possible. Instead of:
+
+```Java
+List<Integer> l = Arrays.asList(1, 2, 3, 5);
+for (Integer i : l) {
+    System.out.println(i);
+}
+```
+
+write:
+
+```Java
+List<Integer> l = Arrays.asList(1, 2, 3, 5);
+l.forEach(i -> System.out.println(i));
+```
+
+or even better:
+
+```Java
+List<Integer> l = Arrays.asList(1, 2, 3, 5);
+l.forEach(System.out::println);
+```
 
 ## Return Empty Containers Instead of `null`s
 
