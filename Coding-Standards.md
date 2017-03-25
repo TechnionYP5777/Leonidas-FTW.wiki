@@ -58,4 +58,32 @@ When using reflection and tasked with receiving the name of a class, there are t
 
 In most cases, in this project, the usage of `Class#simpleName()` should be prefered over the other 2.
 
-## Warnings Policy ##
+## Lambda Expressions
+
+λ expressions should be used whenever possible, insted of creating anonymous classes.
+
+## Javadocs
+
+Document your code, please.
+
+All public and protected methods must have well written Javadocs, while line comments should be used where the purpose of the code is not obvious to the reader.
+
+## Use Interface with Default Methods
+
+Prefer using interfaces with default methods instead of abstract classes where possible, mainly if the abstract classes don't require fields.
+
+## Method References
+
+Use this syntactic sugar where possible (IntelliJ should aid you in this task). Instead of writing the following:
+
+```Java
+Stream.of("111", "22", "3").map(s -> s.length()).forEach(i -> System.out.println(i));
+```
+
+this syntactic sugar shortens it and makes it much more readable:
+
+```Java
+Stream.of("111", "22", "3").map(String::length).forEach(System.out::println);
+```
+
+## Warnings Policy 
