@@ -38,4 +38,24 @@ public List<Integer> yes(String a) {
 
 This prevents overhead caused by many null checks.
 
+## Perform `null` Checks Unless it Ruins Fluent API
+
+A function should always perforn `null` checks to avoid unexpected `NPE`s, **unless**, it ruins fluent API where an `NPE` cannot be thrown. For example:
+
+```Java
+e.getParent().getFirstChild().getText().equals("pineapple");
+```
+
+the `#getText()` method might return `null`, but not in this context. If we were to perform null checks in this code, it would ruin the fluent API and overhead the code with needless checks.
+
+## Use `Class#simpleName()` Instead of Other Alternatives
+
+When using reflection and tasked with receiving the name of a class, there are three major options:
+
+* `Class#simpleName()`
+* `Class#canonicalName()`
+* `Class#name()`
+
+In most cases, in this project, the usage of `Class#simpleName()` should be prefered over the other 2.
+
 ## Warnings Policy ##
