@@ -127,7 +127,7 @@ This means the latest version available as of writing this, meaning 8u121
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ## When declaring variable types, use the the highest ancestor type possible
-For example if B is derived from A, one should replace
+For example if B is derived from A, one should replace (when possible)
 ```java
 List<B> l = new ArrayList<>()
 ```
@@ -135,10 +135,9 @@ with:
 ```java
 List<A> l = new ArrayList<>()
 ```
-when possible.
 Also, declarations like this one:
 ```java
-Object wtf = new ArrayList<>()
+Object wth = new ArrayList<>()
 ```
 should never exist
 
