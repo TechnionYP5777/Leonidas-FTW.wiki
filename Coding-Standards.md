@@ -144,3 +144,9 @@ should never exist
 
 ## Warnings Policy
 see issue #131
+
+## inspections that should be turned off
+The inspections menu resides in settings>Editor>Inspections.
+There, choose to disable the inspection (which will disable the related warning):
+Java > Declaration redundancy > Declaration access can be weaker
+
