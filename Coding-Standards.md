@@ -123,6 +123,7 @@ This means the latest version available as of writing this, meaning 2017.1
 
 ## Use the most recent version of JDK
 This means the latest version available as of writing this, meaning 8u121
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 ## When declaring variable types, use the the highest ancestor type possible
 For example if B is derived from A, one should replace
