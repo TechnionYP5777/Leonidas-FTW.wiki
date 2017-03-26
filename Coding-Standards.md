@@ -120,6 +120,7 @@ Preferably one word, formatted in camel case
 
 ## Use the most recent version of Intellij
 This means the latest version available as of writing this, meaning 2017.1
+https://www.jetbrains.com/idea/download/
 
 ## Use the most recent version of JDK
 This means the latest version available as of writing this, meaning 8u121
