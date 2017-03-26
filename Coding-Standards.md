@@ -4,7 +4,7 @@ This wiki page will cover the coding standards used throughout the project, whic
 
 ## Class Documentations
 
-Each class must have a Javadoc preceding its delaration that includes the author of the class, and the date it was created. Preferably, this Javadoc will also include a short explanation about the class and how to use it. Use the following format:
+Each class must have a Javadoc preceding its declaration that includes the author of the class, and the date it was created. Preferably, this Javadoc will also include a short explanation about the class and how to use it. Use the following format:
 
 ```Java
 /**
