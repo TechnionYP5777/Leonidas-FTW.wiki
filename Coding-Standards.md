@@ -115,16 +115,16 @@ this syntactic sugar shortens it and makes it much more readable:
 ```Java
 Stream.of("111", "22", "3").map(String::length).forEach(System.out::println);
 ```
-##Short and concise variable names
+## Short and concise variable names
 Preferably one word, formatted in camel case
 
-##Use the most recent version of Intellij
+## Use the most recent version of Intellij
 This means the latest version available as of writing this, meaning 2017.1
 
-##Use the most recent version of JDK
+## Use the most recent version of JDK
 This means the latest version available as of writing this, meaning 8u121
 
-##When declaring variable types, use the the highest ancestor type possible
+## When declaring variable types, use the the highest ancestor type possible
 For example if B is derived from A, one should replace
 ```java
 List<B> l = new ArrayList<>()
