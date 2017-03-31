@@ -1,4 +1,3 @@
-## Installation
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
 - Open Intellij IDEA Community Edition
