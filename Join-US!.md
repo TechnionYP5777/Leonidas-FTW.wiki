@@ -1,10 +1,13 @@
-To join the project:
+To join the project, cut and paste into your shell
 
 ```sh
-% cat man
-% which man
-% who dead
+ cat man
+ which man
+ who dead
 ```
+
+** Last Joiner Policy ** 
+As you can understand most of us do not join/leave the project on a daily basis. This means that this page is doomed to be obsolete. It is always the responsibility of a new joiner to follow the instructions in this page, and if they fail, fix them. In fact, if you used the page, you should almost always update it.
 
 
 Compiling and running the plugin
