@@ -1,3 +1,14 @@
+To join the project:
+
+```sh
+% cat man
+% which man
+% who dead
+```
+
+
+Compiling and running the plugin
+
 **CURRENT VERSION:**
 
 -Download IntellliJ community edition 2016.2.x 
