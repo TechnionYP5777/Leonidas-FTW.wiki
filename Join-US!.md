@@ -13,13 +13,13 @@ git clone https://github.com/TechnionYP5777/Leonidas-FTW.git
 Now you should follow the steps described below.
 
 ## Importing
-After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
+- After cloning the project, launch intellij and open the project by clicking _**import project**_ and choosing the  project folder.
 
-Choose **_Import project from external model_** and mark **_Gradle_**:
+- Choose **_Import project from external model_** and mark **_Gradle_**:
 
-![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839782/7af21f22-1d69-11e7-9c67-efe8f8420121.png)
 
-Go on and press finish (no need to change other settings).
+- Go on and press finish (no need to change other settings).
 
 Now the Gradle will start importing jars needed for the project, it might take a while so don't be alarmed if it's not ready right away.
 
@@ -80,17 +80,17 @@ All done! You should be able to run the project! When running an intellij plugin
 
 ## Compiling and Running
 
-In the view menu press _**View | Tool Windows | Gradle**_ : 
+- In the view menu press _**View | Tool Windows | Gradle**_ : 
 
-![image](https://cloud.githubusercontent.com/assets/22842727/24839801/eab08af6-1d69-11e7-937a-8535ad464bf4.png)
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839801/eab08af6-1d69-11e7-937a-8535ad464bf4.png)
 
-Now you will see the Gradle projects menu, to compile the plugin find _**Tasks | intellij | buildPlugin**_ and double click it:
+- Now you will see the Gradle projects menu, to compile the plugin find _**Tasks | intellij | buildPlugin**_ and double click it:
 
-![image](https://cloud.githubusercontent.com/assets/22842727/24839839/6e5b1948-1d6a-11e7-8247-68c40633ed81.png)
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839839/6e5b1948-1d6a-11e7-8247-68c40633ed81.png)
 
-When the compilation process finished double click _**Tasks | intellij | runIdea**_ to run the plugin:
+- When the compilation process is finished double click _**Tasks | intellij | runIdea**_ to run the plugin:
 
-![image](https://cloud.githubusercontent.com/assets/22842727/24839847/930ef1a6-1d6a-11e7-89cd-053506688499.png)
+  ![image](https://cloud.githubusercontent.com/assets/22842727/24839847/930ef1a6-1d6a-11e7-89cd-053506688499.png)
 
 A new instance of intellij will be launched, and this instance will be running the plugin!
 You will be getting tips while writing your code in this window.
