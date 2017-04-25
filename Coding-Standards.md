@@ -149,3 +149,5 @@ The inspections menu resides in settings>Editor>Inspections.
 There, choose to disable the inspection (which will disable the related warning):
 Java > Declaration redundancy > Declaration access can be weaker
 
+## Spartanization
+All included code should be spartanized prior to inclusion, unless spartanizing it will cause issues with it's functionality
