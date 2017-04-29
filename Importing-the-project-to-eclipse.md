@@ -12,7 +12,7 @@ after the porject finished importing, there should be errors in the resources an
 
 ![](https://image.ibb.co/dmJcvk/Screenshot_from_2017_04_29_14_39_20.png)
 
-These errors appear due to a bug in the buildship plugin that doesn't cause the resources to be ignored. fixing this is easy though. we will force eclipse to ignore these packages.
+These errors appear due to a bug in the buildship plugin that considers the resources to be source code. fixing this is easy though. we will force eclipse to ignore the code in these folders.
 right click the resources folder -> build path -> configure inclusion/exclusion filters
 then add the exclusion filter * to the empty list of exclusion filters. * will exclude the entire package from the build:
 
