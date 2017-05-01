@@ -8,7 +8,7 @@ Each class must have a Javadoc preceding its declaration that includes the autho
 
 ```Java
 /**
- * @author Michal Cohen, Roey Maor, Anna Bel, Oren Afek, Amir Sagiv, Roei Raz, Sharon Levenzon Kuninin
+ * @author Michal Cohen, Roey Maor, Anna Belozovsky, Oren Afek, Amir Sagiv, Roei Raz, Sharon Levenzon Kuninin
  * @since 25/3/17
  *
  * <short explanation about the class>
