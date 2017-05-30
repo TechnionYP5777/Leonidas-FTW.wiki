@@ -1,5 +1,3 @@
-### **Notice**: The installation is currently incompatible with IntelliJ CE 2017.1, therefore non of the options will work.
-
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
 
