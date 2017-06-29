@@ -2,7 +2,7 @@ Welcome to the IntelliJ-Spartanizer wiki!
 Here you will find plugin tutorials, theoretical discussions and developers notes.
 ## User Manual
 * [Installation instructions](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Install-Me)
-* [User Guide](https://github.com/SpartanRefactoring/Spartanizer/wiki/Tutorial)
+* [User Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/User-Guide)
 * [Developer Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Join-US!)
 
 ## Developer Guide
