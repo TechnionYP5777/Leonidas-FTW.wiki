@@ -16,6 +16,6 @@ by selecting the Leonidas menu, you can optimize your use :
 - **Toolbox Controller** - Here you can customize your plugin by choosing the tippers you want to be notified on and those you rather not to apply. Also, you can customize some of our tippers to your own style!
 - **Spartanize entire project**
 - **Add SpartanizerUtils file** - by adding this file to your project, you can use our Nano-patterns tippers (information about them can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns))
-- **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found here**************)
+- **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas))
 - **Analyze File** - find out what tippers are available for the current file your'e working on and jump right to them!
 
