@@ -3,7 +3,6 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 ## User Manual
 * [Installation instructions](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Install-Me)
 * [User Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/User-Guide)
-* [Developer Guide](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Join-US!)
 
 ## Developer Guide
 #### How to start?
