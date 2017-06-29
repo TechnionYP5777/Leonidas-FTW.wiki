@@ -1,5 +1,6 @@
-## IntelliJ Compatibility Versions
-   The plugin can be installed on any IntelliJ Community version not early than **IntelliJ 2014.1**
+## Requierments:
+* The plugin can be installed on any IntelliJ Community version not early than **IntelliJ 2014.1**
+* Make sure you have jdk8 installed on your machine and find out it's location
 ## Install Me
 The plugin can be installed in one of two options:
 ### Option 1 - Download and Install from JetBrains Plugins Repository
