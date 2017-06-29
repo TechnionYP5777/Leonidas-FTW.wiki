@@ -11,4 +11,4 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 * Study the Leonidas language and Engine - Coming soon...
 
 #### Methodology
-* [Work with GIT Through IntelliJ!](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Git-Merging-with-Jet-Brains's-git-framwork)
+* [Work with IntelliJ & GIT!](https://webcourse.cs.technion.ac.il/236703/Spring2017/ho/WCFiles/ide_git_workshop.pdf)
