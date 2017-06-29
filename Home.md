@@ -10,7 +10,7 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 * [Joining develop team!](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Join-US!)
 * Study the Leonidas language and Engine - Coming soon...
 
-##Information
+## Information
 * [What is Leonidas language?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)
 * [What Nano - Patterns?](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)
 
