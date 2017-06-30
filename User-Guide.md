@@ -19,13 +19,23 @@ upon clicking this option, a window similar to this will open:
 
 Using this feature you can test the plugin behavior on code examples. Let's see one!
 Say you want to test the Leonidas plugin behavior on this code:
-`if(!(!(true)))
-   x += 1;`
+`if(!(!(true))){
+	s.equals("hello");
+}`
 Paste the code in the Input window:
 
-![image](https://user-images.githubusercontent.com/15860047/27727220-2dd6df22-5d86-11e7-8048-b4b66010f681.png)
+![image](https://user-images.githubusercontent.com/15860047/27728168-e6a15304-5d89-11e7-8c29-7a356efe79aa.png)
 
-By pressing Spartanize once, you will get the new code after applying **********************
+
+By pressing Spartanize Once, the plugin will spartanize the first later of the code, giving this result:
+
+![image](https://user-images.githubusercontent.com/15860047/27728229-1fb48eae-5d8a-11e7-93e6-043f1fe9d201.png)
+
+If you want to see the code after all Spartanization phases, press the Recursive Spartanization. your result will be:
+
+![image](https://user-images.githubusercontent.com/15860047/27728305-53e8a304-5d8a-11e7-9695-e577fe0ba42c.png)
+
+You can also use the Step button to see each and every step of spartanization process on your code example!
 
 - **Toolbox Controller** - Here you can customize your plugin by choosing the tippers you want to be notified on and those you rather not to apply. Also, you can customize some of our tippers to your own style!
 Using this feature you can check / uncheck the tippers you want to get notified about:
