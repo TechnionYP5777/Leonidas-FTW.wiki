@@ -13,7 +13,48 @@ by selecting the Leonidas menu, you can optimize your use :
 - **Disable / Enable Nano patterns** - information about them can be found Nano patterns can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns)
 - **Spartanize current file**
 - **Playground** - An environment you can test the spartanization rules without affecting your project files!
+upon clicking this option, a window similar to this will open:
+
+![image](https://user-images.githubusercontent.com/15860047/27726949-20e1f2d0-5d85-11e7-8620-a595e31a7237.png)
+
+Using this feature you can test the plugin behavior on code examples. Let's see one!
+Say you want to test the Leonidas plugin behavior on this code:
+`if(!(!(true)))
+   x += 1;`
+Paste the code in the Input window:
+
+![image](https://user-images.githubusercontent.com/15860047/27727220-2dd6df22-5d86-11e7-8048-b4b66010f681.png)
+
+By pressing Spartanize once, you will get the new code after applying **********************
+
 - **Toolbox Controller** - Here you can customize your plugin by choosing the tippers you want to be notified on and those you rather not to apply. Also, you can customize some of our tippers to your own style!
+Using this feature you can check / uncheck the tippers you want to get notified about:
+
+![image](https://user-images.githubusercontent.com/15860047/27727573-b616e7e6-5d87-11e7-835f-d69dd95571b6.png)
+
+when moving your cursor over a tipper in the list, an example of the tipper's behavior will be presented on the right side of the window, as seen in the above image.
+
+By pressing Apply or OK, the changes will be saved and the plugin will be updated according to your choices.
+
+Also, the controller allows you to change the behavior of some of the tippers.
+Double clicking the "MethodDeclarationChangeSingleParameterToCent" a new window will be opened:
+
+![image](https://user-images.githubusercontent.com/15860047/27727709-5719994a-5d88-11e7-87e1-fff71d87ca56.png)
+
+Here you can play with the tipper's properties, to make it work in your own style.
+For example:
+
+![image](https://user-images.githubusercontent.com/15860047/27727779-98867ae2-5d88-11e7-9ea9-60e655848e2f.png)
+
+For these changes, the tip will change the parameter of a method with a single parameter to "banana" if and only if:
+1. the method isn't "main" method
+2. the method parameter name isn't already "banana" or "apple"
+3. the method is a private and a static method.
+4. the method's body doesn't contain any "banana".
+
+Notice, that currently this is the only tipper available for edditing, developers can easily add this feature to more tipper!
+
+
 - **Spartanize entire project**
 - **Add SpartanizerUtils file** - by adding this file to your project, you can use our Nano-patterns tippers (information about them can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns))
 - **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas))
