@@ -70,3 +70,10 @@ Notice, that currently this is the only tipper available for edditing, developer
 - **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas))
 - **Analyze File** - find out what tippers are available for the current file your'e working on and jump right to them!
 
+Using this feature you can see all available tippers in the file your'e working on.
+For example:
+
+![image](https://user-images.githubusercontent.com/15860047/27728556-0cbc4750-5d8b-11e7-9cce-c52dcd0b3d08.png)
+
+You can see every tipper available in your file. Double click one of the tippers to jump right to the line where the tipper can be applied!
+
