@@ -68,6 +68,22 @@ Notice, that currently this is the only tipper available for edditing, developer
 - **Spartanize entire project**
 - **Add SpartanizerUtils file** - by adding this file to your project, you can use our Nano-patterns tippers (information about them can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Nano-patterns))
 - **Add New Tipper** - Add your own tippers to the plugin using Leonidas language. (information about the language can be found [Here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas))
+
+![image](http://i.imgur.com/tHdHQY9.png)
+
+Using the **Add Tipper** window you are able to create new tippers and specify their:
+
+* Name - The name of the tipper which will be displayed in the Controller.
+* Description - A description of the tipper which will be displayed when spartanazying a piece of code.
+* Matcher and Replacer templates - Templates written in the Leonidas language (see FSAFSAFSA) that specify the structure a piece of code needs to meet in order to be spartanized by this tipper, and the result of the spartanization process.
+* Constraints - Constraints written in the Leonidas language (see FSAFSA) that need to be met in order for the code to be spartanized bu this tipper.
+
+After you finish writing the tipper, click the on the **Save** button to add the tipper to the system. If there were any errors parsing the tipper, an error message will be displayed and you will have an option to fix the tipper.
+
+The following example shows the completed form of a tipper that replaces any assignment of the form `x = 5;` with `x = 50;` for any variables that start with `xxx`:
+
+![image](http://i.imgur.com/YiQP5aU.png)
+
 - **Analyze File** - find out what tippers are available for the current file your'e working on and jump right to them!
 
 Using this feature you can see all available tippers in the file your'e working on.
