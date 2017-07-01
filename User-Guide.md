@@ -75,8 +75,8 @@ Using the **Add Tipper** window you are able to create new tippers and specify t
 
 * Name - The name of the tipper which will be displayed in the Controller.
 * Description - A description of the tipper which will be displayed when spartanazying a piece of code.
-* Matcher and Replacer templates - Templates written in the Leonidas language (see FSAFSAFSA) that specify the structure a piece of code needs to meet in order to be spartanized by this tipper, and the result of the spartanization process.
-* Constraints - Constraints written in the Leonidas language (see FSAFSA) that need to be met in order for the code to be spartanized bu this tipper.
+* Matcher and Replacer templates - Templates written in the Leonidas language (see [here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)) that specify the structure a piece of code needs to meet in order to be spartanized by this tipper, and the result of the spartanization process.
+* Constraints - Constraints written in the Leonidas language (see [here](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Leonidas)) that need to be met in order for the code to be spartanized bu this tipper.
 
 After you finish writing the tipper, click the on the **Save** button to add the tipper to the system. If there were any errors parsing the tipper, an error message will be displayed and you will have an option to fix the tipper.
 
