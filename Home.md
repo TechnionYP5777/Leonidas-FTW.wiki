@@ -8,6 +8,7 @@ Here you will find plugin tutorials, theoretical discussions and developers note
 #### How to start?
 * [Joining develop team!](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Join-US!)
 * [Our coding standards](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Coding-Standards)
+* [Opening new issue rules](https://github.com/TechnionYP5777/Leonidas-FTW/wiki/Opening-New-Issue)
 * Study the Leonidas language and Engine - Coming soon...
 
 ## Information
